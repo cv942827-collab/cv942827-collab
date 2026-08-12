@@ -1,16 +1,35 @@
-## Hi there 👋
+# Olá, eu sou o Caio Machado Vieira! 👋
 
-<!--
-**cv942827-collab/cv942827-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo ao meu perfil do GitHub! Sou apaixonado por tecnologia e estou atualmente cursando o ensino médio (2º ano) junto com um curso técnico de Informática, focado em expandir meus conhecimentos no mundo da programação.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Sobre Mim
+
+* 🏫 **Escolaridadade:** 2º ano do Ensino Médio
+* 📚 **Formação:** Técnico em Informática
+* 🎯 **Foco Atual:** Aprendendo lógica de programação e desenvolvendo projetos práticos para web e sistemas.
+
+---
+
+## 🛠️ Tecnologias e Ferramentas
+
+Aqui estão algumas das tecnologias com as quais estou trabalhando e estudando:
+
+* **Linguagens:** HTML, CSS, JavaScript
+* **Ferramentas:** Visual Studio Code, Git, GitHub
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="180px" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 📬 Conecte-se comigo
+
+* **GitHub:** [@SEU-USUARIO](https://github.com/SEU-USUARIO)
